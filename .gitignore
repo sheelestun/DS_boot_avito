@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+/data/
+/artifacts/
+*.cbm
+*.joblib
+*.parquet
+*.csv
+*.csv.gz
+submission-top10.txt
